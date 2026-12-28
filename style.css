@@ -1,0 +1,25 @@
+@font-face{font-family:Grenze;src:url(fonts/Grenze.ttf);font-weight:100 900}
+@font-face{font-family:"Alegreya Sans";src:url(fonts/AlegreyaSans-Medium.ttf);font-weight:400}
+@font-face{font-family:"Alegreya Sans";src:url(fonts/AlegreyaSans-Bold.ttf);font-weight:700}
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#12100d;color:#ddd0b8;font:19px/1.5 "Alegreya Sans",sans-serif}
+h1,h2,h3{font-family:Grenze,serif;color:#f0e4cc;line-height:1.1;margin:0}
+h1{font-size:56px}h2{font-size:36px;margin:56px 0 16px}h3{font-size:25px;font-weight:600}
+a{color:#e9a04c}a:focus-visible,video:focus-visible{outline:3px solid #e9a04c}
+main,header,footer{max-width:1000px;margin:0 auto;padding:0 20px}
+header{display:flex;gap:24px;align-items:baseline;padding-top:16px;padding-bottom:16px}
+header .name{font:600 28px Grenze,serif;color:#f0e4cc;text-decoration:none;margin-right:auto}
+footer{padding-top:56px;padding-bottom:40px;color:#a3957d;font-size:16px}
+p{margin:0 0 14px;max-width:68ch}ul{margin:0 0 14px;padding-left:22px}
+video,.picture{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+.lead{font-size:23px;margin:10px 0 22px}.note{color:#a3957d}
+.get{display:inline-block;background:#8c3318;color:#fff;font-weight:700;font-size:21px;padding:12px 22px;text-decoration:none}
+.get.off{background:#3a342b;color:#c9bca3}
+dl{display:grid;grid-template-columns:minmax(110px,max-content) 1fr;gap:6px 20px;margin:0}dt{font-weight:700;color:#f0e4cc}dd{margin:0}
+.entry{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:18px 0;border-top:1px solid #39322a}
+.entry>img{width:64px;height:64px;object-fit:contain;background:#1f1b16}
+.entry ul{margin-top:6px}.entry video{margin-top:10px;max-width:720px}
+table{border-collapse:collapse;margin:6px 0 10px}td{padding:2px 16px 2px 0;vertical-align:top}
+.old{color:#a3957d}.new{color:#f0e4cc;font-weight:700}
+@media(max-width:600px){body{font-size:18px}h1{font-size:42px}h2{font-size:31px;margin-top:44px}.entry{grid-template-columns:44px 1fr;gap:12px}.entry>img{width:44px;height:44px}.entry video{margin-left:-56px;width:calc(100% + 56px)}dl{gap:6px 12px;grid-template-columns:minmax(80px,34%) 1fr}td{padding-right:10px}}
